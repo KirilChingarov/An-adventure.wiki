@@ -1,6 +1,8 @@
 # Platform :    
   
 The project is built using Unity editor v.2019.3.3f1(64-bit) and C#.  
+  
+# Code Base:  
 [Code Base](https://github.com/KirilChingarov/An-adventure/)  
   
 # Tools and requirements :  
@@ -14,7 +16,7 @@ The project is built using Unity editor v.2019.3.3f1(64-bit) and C#.
 Built-in Visual Studio.  
   
 # **VCS and branching strategy:**  
-Git is used as a version control system. The branching strategy is Git flow. The master branch contains the last stable version. The development branch branches from master, merges in it and contains the latest version. The feature branches branch off development and contain separate features. They are later merged in development. The bugfix branches branch off development or mster and are merged back in development or master. The release branches contain the latest build of the game.  
+Git is used as a version control system. The branching strategy is Git flow. The master branch contains the last stable version. The development branch branches from master, merges in it and contains the latest version. The feature branches branch off development and contain separate features. They are later merged in development. The bugfix branches branch off development or master and are merged back in development or master. The release branches contain the latest build of the game.  
   
 # Setting up :  
 1. Download and install the Unity hub: https://store.unity.com/download ;  
