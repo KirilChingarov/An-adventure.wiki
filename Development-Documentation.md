@@ -43,5 +43,5 @@ https://docs.google.com/document/d/1jMp_YyhrrpSB13ug9ZhL5P3dHdX4IaO3TfYI4kwdHsk/
 
 # Other useful links:  
 [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
-[Unity Manual](https://docs.unity3d.com/Manual/index.html)
+[Unity Manual](https://docs.unity3d.com/Manual/index.html)  
 [A*Pathfinding](https://arongranberg.com/astar/documentation/4_2_1_d6eff531/)  
