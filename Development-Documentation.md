@@ -29,6 +29,14 @@ Git is used as a version control system. The branching strategy is Git flow. The
 `git checkout development`  
 3. Pull the latest changes :  
 `git pull origin development`  
- 
+   
+# Keybindings  
+Horizontal Movement - A/D  
+Jump/Double Jump - Space  
+Dash - A/W/D + L. Shift  
+Melee Attack - Left Mouse Button  
+Fireball - Right Mouse Button
+  
 # Official documentation : 
-https://docs.unity3d.com/Manual/index.html  
+[Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
+[Unity Manual](https://docs.unity3d.com/Manual/index.html)
