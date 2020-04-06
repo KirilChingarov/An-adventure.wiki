@@ -1,7 +1,8 @@
 # Platform :    
   
-The project is built using Unity editor v.2019.3.3f1(64-bit).  
-
+The project is built using Unity editor v.2019.3.3f1(64-bit) and C#.  
+[Code Base](https://github.com/KirilChingarov/An-adventure/)  
+  
 # Tools and requirements :  
 
 **Operating system**    
@@ -38,5 +39,9 @@ Melee Attack - Left Mouse Button
 Fireball - Right Mouse Button
   
 # Official documentation : 
+https://docs.google.com/document/d/1jMp_YyhrrpSB13ug9ZhL5P3dHdX4IaO3TfYI4kwdHsk/edit  
+
+# Other useful links:  
 [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
 [Unity Manual](https://docs.unity3d.com/Manual/index.html)
+[A*Pathfinding](https://arongranberg.com/astar/documentation/4_2_1_d6eff531/)  
